@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rovian Research and Analytics</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Blinking animation */
+    @keyframes blink {
+      0%, 50%, 100% { opacity: 1; }
+      25%, 75% { opacity: 0; }
+    }
+    .blink {
+      animation: blink 1s step-start infinite;
+    }
+
+    /* Space fix for fixed header and footer */
+    body {
+      padding-top: 150px; /* space for fixed header */
+      padding-bottom: 90px; /* space for fixed footer */
+    }
+  </style>
+</head>
+
+<body class="bg-white text-[#355E3B] font-sans">
+
+  <!-- FIXED HEADER -->
+  <header class="flex items-center justify-between p-2 shadow-sm bg-white fixed top-0 left-0 w-full z-50">
+    <div class="flex items-center space-x-3">
+      <!-- Enhanced SVG Logo -->
+      <svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 600 600">
+        <!-- Circle -->
+        <circle cx="300" cy="300" r="175" fill="#ffffff" stroke="#355E3B" stroke-width="6"/>
+        <!-- Main Title -->
+        <text x="300" y="280" font-family="Georgia" font-size="85" font-weight="700" fill="#355E3B" text-anchor="middle">Rovian</text>
+        <!-- Maroon Line -->
+        <rect x="170" y="295" width="260" height="6" rx="3" fill="#800000"/>
+        <!-- Tagline -->
+        <text x="300" y="345" font-family="Montserrat" font-size="28" font-weight="600" fill="#37506A" text-anchor="middle">Data. Insights. Impact.</text>
+      </svg>
+      <h1 class="text-2xl font-bold">Rovian Research and Analytics</h1>
+    </div>
+    <nav class="space-x-6 text-lg">
+      <a href="#about" class="hover:text-[#800000]">About</a>
+      <a href="#services" class="hover:text-[#800000]">Services</a>
+      <a href="#projects" class="hover:text-[#800000]">Projects</a>
+      <a href="#careers" class="hover:text-[#800000]">Careers</a>
+      <a href="#contact" class="hover:text-[#800000]">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="text-center py-20 bg-[#E8F0E8]">
+    <h2 class="text-4xl font-bold mb-4">Transforming Data into Actionable Insights</h2>
+    <p class="text-lg text-[#37506A] mb-6">We empower organizations with data-driven solutions for impact.</p>
+    <a href="#contact" class="bg-[#800000] text-white px-6 py-3 rounded-full hover:bg-[#355E3B] transition">Get in Touch</a>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="py-16 px-8 max-w-4xl mx-auto text-center">
+    <h3 class="text-3xl font-semibold mb-4">About Us</h3>
+    <p class="text-lg text-[#37506A] leading-relaxed">
+      Rovian Research and Analytics is a data-focused consulting firm dedicated to empowering organizations through insightful analysis, research, and technology-driven solutions. 
+      Our team leverages statistical programming, dashboard development, and rigorous data science to help you make evidence-based decisions.
+    </p>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="bg-[#E8F0E8] py-16 px-8 text-center">
+    <h3 class="text-3xl font-semibold mb-10">Our Services</h3>
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+      
+      <!-- Data Analytics -->
+      <div class="p-6 bg-white rounded-2xl shadow hover:shadow-lg transition relative">
+        <h4 class="text-xl font-semibold mb-3 text-[#800000]">Data Analytics</h4>
+        <p>Comprehensive data cleaning, visualization, and advanced analytics using R, Python, and Power BI.</p>
+        <p class="mt-4 text-lg text-[#37506A] font-semibold">Completed Projects: 
+          <span id="countAnalytics" class="blink text-[#800000] font-bold text-2xl">0</span>
+        </p>
+      </div>
+
+      <!-- Research & Evaluation -->
+      <div class="p-6 bg-white rounded-2xl shadow hover:shadow-lg transition relative">
+        <h4 class="text-xl font-semibold mb-3 text-[#800000]">Research & Evaluation</h4>
+        <p>Designing and implementing impact evaluations and evidence-based research studies.</p>
+        <p class="mt-4 text-lg text-[#37506A] font-semibold">Completed Projects: 
+          <span id="countResearch" class="blink text-[#800000] font-bold text-2xl">0</span>
+        </p>
+      </div>
+
+      <!-- Monitoring & Learning -->
+      <div class="p-6 bg-white rounded-2xl shadow hover:shadow-lg transition relative">
+        <h4 class="text-xl font-semibold mb-3 text-[#800000]">Monitoring & Learning</h4>
+        <p>Developing robust M&E frameworks, data systems, and dashboards for NGOs and institutions.</p>
+        <p class="mt-4 text-lg text-[#37506A] font-semibold">Completed Projects: 
+          <span id="countML" class="blink text-[#800000] font-bold text-2xl">0</span>
+        </p>
+      </div>
+
+      <!-- Dashboard Development -->
+      <div class="p-6 bg-white rounded-2xl shadow hover:shadow-lg transition relative">
+        <h4 class="text-xl font-semibold mb-3 text-[#800000]">Dashboard Development</h4>
+        <p>Interactive dashboards in Power BI and R Shiny to visualize performance and impact in real-time.</p>
+        <p class="mt-4 text-lg text-[#37506A] font-semibold">Completed Projects: 
+          <span id="countDash" class="blink text-[#800000] font-bold text-2xl">0</span>
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="py-16 px-8 text-center">
+    <h3 class="text-3xl font-semibold mb-10">Projects</h3>
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+      <div class="p-6 bg-[#E8F0E8] rounded-2xl shadow">
+        <h4 class="text-xl font-semibold mb-2 text-[#355E3B]">Safe Water Monitoring Dashboard</h4>
+        <p class="text-[#37506A]">Quarterly data quality and adoption tracking for chlorine dispensers.</p>
+      </div>
+      <div class="p-6 bg-[#E8F0E8] rounded-2xl shadow">
+        <h4 class="text-xl font-semibold mb-2 text-[#355E3B]">Adoption Study on Water Treatment</h4>
+        <p class="text-[#37506A]">Research using machine learning and logistic regression to assess adoption behavior.</p>
+      </div>
+      <div class="p-6 bg-[#E8F0E8] rounded-2xl shadow">
+        <h4 class="text-xl font-semibold mb-2 text-[#355E3B]">Field Data Visualization</h4>
+        <p class="text-[#37506A]">Interactive R Shiny tools for real-time visualization of field monitoring data.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CAREERS -->
+  <section id="careers" class="bg-white py-16 text-center">
+    <h3 class="text-3xl font-semibold mb-4">Careers</h3>
+    <p class="text-lg text-[#37506A]">There are currently no open positions at the moment.</p>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="bg-[#E8F0E8] py-16 text-center">
+    <h3 class="text-3xl font-semibold mb-4">Get in Touch</h3>
+    <p class="text-lg mb-6 text-[#37506A]">We’d love to collaborate on your next data project.</p>
+
+    <p class="text-lg text-[#37506A] mb-2">
+      Mobile: <a href="tel:+254727550432" class="text-[#800000] font-semibold hover:underline">+254 727 550 432</a>
+    </p>
+
+    <p class="text-lg text-[#37506A] mb-2">
+      Email: <a href="mailto:rovian.analytics@gmail.com" class="text-[#800000] font-semibold hover:underline">rovian.analytics@gmail.com</a>
+    </p>
+
+    <p class="text-lg text-[#37506A]">
+      LinkedIn: <a href="https://www.linkedin.com/company/rovian-research-and-analytics/" class="text-[#800000] font-semibold hover:underline">Rovian Research and Analytics</a>
+    </p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="text-center py-6 text-sm bg-white text-[#37506A] border-t">
+    © 2025 Rovian Research and Analytics — All rights reserved.
+  </footer>
+
+  <!-- JS COUNTERS -->
+  <script>
+    function animateCount(elementId, max) {
+      let count = 0;
+      const counter = document.getElementById(elementId);
+      const interval = setInterval(() => {
+        if (count < max) {
+          count++;
+          counter.textContent = count;
+        } else {
+          clearInterval(interval);
+          counter.classList.remove("blink");
+        }
+      }, 600);
+    }
+
+    animateCount("countAnalytics", 8);
+    animateCount("countResearch", 6);
+    animateCount("countML", 7);
+    animateCount("countDash", 5);
+  </script>
+
+</body>
+</html>
